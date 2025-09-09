@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untitled quiz</title>
+<style>
+  body {
+    margin: 0;
+    font-family: "Segoe UI",  Tahoma, sans-serif;
+    background: linear-gradient(260deg, #e8eafc, #f8f0ff);
+    display: flex;
+    justify-content: center;
+    padding: 40px 10px;
+  }
+  .form-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 700px;
+    width: 100%;
+    padding: 40px;
+  }
+  h1 {
+    margin-top: 0;
+    font-size: 28px;
+    font-weight: 600;
+  }
+  .form-desc {
+    margin-bottom: 30px;
+    color: #444;
+    font-size: 15px;
+  }
+  .question {
+    margin-bottom: 60px;
+    font-size: 1.0625rem;
+    line-height: 1.3;
+  }
+  .question h3 {
+    font-weight: 400;
+    font-size:17px;
+    margin-bottom: 12px;
+    color: #222;
+  }
+  .options label {
+    color: #242424;
+    display: block;
+    margin-bottom: 15px;
+    padding-left: 15px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  .options input {
+    margin-right: 8px;
+    padding-left: 15px;
+  }
+  .input-text {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    padding-left: 15px;
+  }
+  .rating {
+    display: flex;
+    gap: 8px;
+  }
+  .rating input {
+    display: none;
+  }
+  .rating label {
+    font-size: 26px;
+    color: #ccc;
+    cursor: pointer;
+  }
+  .rating input:checked ~ label,
+  .rating label:hover,
+  .rating label:hover ~ label {
+    color: #514ac9;
+  }
+  .btn-submit {
+    background: #514ac9;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+  .btn-submit:hover {
+    background: #3e399c;
+  }
+  /* Footer */
+  .footer {
+    margin-top: 40px;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+    color: #444;
+  }
+  .footer img {
+    height: 70px;
+    vertical-align: right;
+    /* margin-right: 18px; */
+  }
+  .footer a {
+    color: #0078d4;
+    text-decoration: none;
+  }
+  .footer a:hover {
+    text-decoration: underline;
+  }
+  .d-block {
+            display: block;
+        }
+</style>
+</head>
+<body>
+
+  <div class="form-card">
+    <h1>Untitled quiz</h1>
+    <p class="form-desc">When you submit this form, it will not automatically collect your details like name and email address unless you provide it yourself.</p>
+    
+    <div class="question">
+      <h3>1. test</h3>
+      <div class="options">
+        <label><input type="radio" name="q1"> ja</label>
+        <label><input type="radio" name="q1"> ne</label>
+      </div>
+    </div>
+    
+    <div class="question">
+      <h3>2. test_textbox</h3>
+      <input type="text" class="input-text" placeholder="Enter your answer">
+    </div>
+    
+    <div class="question">
+      <h3>3. test</h3>
+      <div class="rating">
+        <input type="radio" id="star1" name="q3"><label for="star1">★</label>
+        <input type="radio" id="star2" name="q3"><label for="star2">★</label>
+        <input type="radio" id="star3" name="q3"><label for="star3">★</label>
+        <input type="radio" id="star4" name="q3"><label for="star4">★</label>
+        <input type="radio" id="star5" name="q3"><label for="star5">★</label>
+      </div>
+    </div>
+    
+    <button class="btn-submit" onclick="alert('Thank you!')">Submit</button>
+
+    <!-- Footer -->
+    <div class="footer">
+      <img src="microsoft365logo.png" alt="Microsoft 365" class = "d-block"/> 
+      <p>This content is created by the owner of the form. The data you submit will be sent to the form owner. Microsoft is not responsible for the privacy or security practices of its customers, including those of this form owner. Never give out your password.</p>
+      <p><b>Microsoft Forms</b> | AI-Powered surveys, quizzes and polls <a href="#">Create my own form</a></p>
+      <p>The owner of this form has not provided a privacy statement as to how they will use your response data. Do not provide personal or sensitive information. | <a href="#">Terms of use</a></p>
+    </div>
+  </div>
+
+</body>
+</html>
